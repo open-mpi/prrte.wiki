@@ -1,14 +1,18 @@
 # Wiki page for capstone24 
 
-This wiki has various odds and ends, gotchas to help with the Univ. Louisville capstone24 project.
+This wiki has various odds and ends and ideas to help with the Univ. Louisville capstone24 project.
+
+## Develop related links
+
+* [Open MPI top level](https://docs.open-mpi.org/en/main/)
+* [Open MPI developer specific](https://docs.open-mpi.org/en/main/developers/index.html).  Note the code style section.
+* [PRRTE developer specific](https://docs.prrte.org/en/latest/developers/index.html)
 
 ## Smoke testing
 
 ## Opening PRs against the project main development branches for Open MPI and PRRTE
 
 ## Debugging
-
-
 
 ## Papers and docs to read first
 

@@ -6,4 +6,11 @@ This wiki has various odds and ends, gotchas to help with the Univ. Louisville c
 
 ## Opening PRs against the project main development branches for Open MPI and PRRTE
 
-## Useful links
+## Debugging
+
+
+
+## Papers and docs to read first
+
+* [Open MPI: Goals, Cocept, and Design of a Next Generation MPI Implementation](https://link.springer.com/chapter/10.1007/978-3-540-30218-6_19)
+* [Open MPI BOF from SC 23](https://www-lb.open-mpi.org/papers/sc-2023/Open-MPI-SC23-BOF.pdf) - useful to learn what's been going on recently with the Open MPI project.

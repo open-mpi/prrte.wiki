@@ -2,7 +2,7 @@
 
 This wiki has various odds and ends and ideas to help with the Univ. Louisville capstone24 project.
 
-## Develop related links
+## Developer related links
 
 * [Open MPI top level](https://docs.open-mpi.org/en/main/)
 * [Open MPI developer specific](https://docs.open-mpi.org/en/main/developers/index.html).  Note the code style section.

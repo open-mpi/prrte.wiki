@@ -7,6 +7,7 @@ This wiki has various odds and ends and ideas to help with the Univ. Louisville 
 * [Open MPI top level](https://docs.open-mpi.org/en/main/)
 * [Open MPI developer specific](https://docs.open-mpi.org/en/main/developers/index.html).  Note the code style section.
 * [PRRTE developer specific](https://docs.prrte.org/en/latest/developers/index.html)
+* [Open MPI Git submodules wiki](https://github.com/open-mpi/ompi/wiki/GitSubmodules)
 
 ## Smoke testing
 

@@ -11,6 +11,18 @@ This wiki has various odds and ends and ideas to help with the Univ. Louisville 
 
 ## Smoke testing
 
+After building Open MPI, and making sure that you've prepended the folder where you installed the MPI compiler scripts like ```mpicc``` to your PATH, you can try to build the example codes in the top level ```examples``` folder.  To test that they work try things like
+```
+./hello_c
+mpirun -np 2 ./hello_c
+mpirun -np 2 ./ring_c
+mpirun -np 2 ./connectivity_c
+```
+work.
+
+[MPI4PY](https://github.com/mpi4py/mpi4py) .  MPI4PY has an extensive set of tests of an MPI implementation via the Python MPI bindings.
+There's a script in our project odds-and-ends repo that can be used to build MPI4PY against your MPI build, and run the testsuite using different numbers of processes.
+
 ## Opening PRs against the project main development branches for Open MPI and PRRTE
 
 ## Debugging

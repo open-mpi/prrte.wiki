@@ -23,7 +23,16 @@ work.
 [MPI4PY](https://github.com/mpi4py/mpi4py) .  MPI4PY has an extensive set of tests of an MPI implementation via the Python MPI bindings.
 There's a script in our project odds-and-ends repo that can be used to build MPI4PY against your MPI build, and run the testsuite using different numbers of processes.
 
-## Opening PRs against the project main development branches for Open MPI and PRRTE
+## Opening PRs against the project main development branches for PRRTE
+
+Assuming here that we went with using _capstone_devel_ for the branch where the team's work will first be staged:
+1. In your Open MPI workarea, move to the 3rd-party/prrte and create and checkout a branch
+1. Make any changes
+1. From top level of the repo do the steps to install the OMPI package
+1. Run make distcheck
+1. Build/run MPI4PY testsuite
+1. If things seem to work, follow instructions in the [project home wiki](https://github.com/open-mpi/prrte/wiki/Capstone24-home-wiki) for opening a Pull Request (PR) against capstone fork of PRRTE
+1. Once the PR is merged into the capstone PRRTE fork, open a PR against the capstone fork of OMPI to advance the PRRTE submodule SHA to include the PRRTE changes
 
 ## Debugging
 

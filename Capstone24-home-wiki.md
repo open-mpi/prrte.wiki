@@ -40,3 +40,4 @@ Assuming here that we went with using _capstone_devel_ for the branch where the 
 
 * [Open MPI: Goals, Cocept, and Design of a Next Generation MPI Implementation](https://link.springer.com/chapter/10.1007/978-3-540-30218-6_19)
 * [Open MPI BOF from SC 23](https://www-lb.open-mpi.org/papers/sc-2023/Open-MPI-SC23-BOF.pdf) - useful to learn what's been going on recently with the Open MPI project.
+* [One pretty good, free GIT reference](https://git-scm.com/book/en/v2) - has a useful subsection on git submodules among many other things.

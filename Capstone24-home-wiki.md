@@ -27,7 +27,7 @@ There's a script in our project odds-and-ends repo that can be used to build MPI
 ## Opening PRs against the project main development branches for PRRTE
 
 Assuming here that we went with using _capstone_devel_ for the branch where the team's work will first be staged:
-1. In your Open MPI workarea, move to the 3rd-party/prrte and create and checkout a branch
+1. In your Open MPI workarea, move to the 3rd-party/prrte folder and create and checkout a branch
 1. Make any changes
 1. From top level of the repo do the steps to install the OMPI package
 1. Run make distcheck

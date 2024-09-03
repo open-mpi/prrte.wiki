@@ -33,6 +33,7 @@ Assuming here that we went with using _capstone_devel_ for the branch where the 
 1. Run make distcheck
 1. Build/run MPI4PY testsuite
 1. If things seem to work, follow instructions in the [project home wiki](https://github.com/open-mpi/prrte/wiki/Capstone24-home-wiki) for opening a Pull Request (PR) against _capstone_devel_  of the capstone fork of PRRTE, otherwise go back to step 2 and repeat.
+1. Check that CI passes, if not go back to step 2.
 1. Once the PR is merged into the capstone PRRTE fork, open a PR against the _capstone_devel_ branch of the capstone fork of OMPI to advance the PRRTE submodule SHA to include the PRRTE changes
 
 ## Opening PRs against the project main development branches for Open MPI
@@ -43,7 +44,7 @@ Assuming here that we went with using _capstone_devel_ for the branch where the 
 1. Build/run MPI4PY testsuite'
 1. If things work well proceed on otherwise go back to step 2.
 1. Open a PR against the _capstone_devel_ branch in the capstone fork of OMPI
-1. Check that CI passes
+1. Check that CI passes.  If not, got back to step2.
 1. Merge in to capstone_devel branch in the capstone fork of OMPI
 
 ## Debugging

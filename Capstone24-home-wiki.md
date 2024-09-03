@@ -22,7 +22,7 @@ mpirun -np 2 ./connectivity_c
 work.
 
 [MPI4PY](https://github.com/mpi4py/mpi4py) .  MPI4PY has an extensive set of tests of an MPI implementation via the Python MPI bindings.
-There's a script in our project odds-and-ends repo that can be used to build MPI4PY against your MPI build, and run the testsuite using different numbers of processes.
+There's a script in our project odds-and-ends repo that can be used to build MPI4PY against your MPI build, and run the testsuite using different numbers of processes.  A script to use for building MPI4PY and running smoke tests of the package is at https://github.com/hppritcha/capstone24_misc/blob/main/scripts/install_mpi4py.sh .  Note you do not need to rebuild MPI4PY unless you make changes to Open MPI (and hence its libraries).  So you may want to make a second script which only runs the tests.
 
 ## Opening PRs against the project main development branches for PRRTE
 

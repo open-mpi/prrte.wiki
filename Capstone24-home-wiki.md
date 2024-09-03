@@ -40,8 +40,9 @@ Assuming here that we went with using _capstone_devel_ for the branch where the 
 1. Make any changes
 1. Do the steps to install the OMPI package
 1. Run make distcheck
-1. Build/run MPI4PY testsuite
-1. Open a PR against the capstone_devel branch in the capstone fork of OMPI
+1. Build/run MPI4PY testsuite'
+1. If things work well proceed on otherwise go back to step 2.
+1. Open a PR against the _capstone_devel_ branch in the capstone fork of OMPI
 1. Check that CI passes
 1. Merge in to capstone_devel branch in the capstone fork of OMPI
 
